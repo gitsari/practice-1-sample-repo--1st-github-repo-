@@ -1,0 +1,38 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightblue;
+  text-align: center;
+  padding-top: 80px;
+}
+
+h1 {
+  color: darkblue;
+}
+h2{
+    color: rgb(240, 33, 147);
+}
+
+p {
+  font-size: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: darkblue;
+  color: white;
+  border: yellowgreen;
+  cursor: pointer;
+}
+button{
+    margin: 15px;
+    border-radius: 30px;
+}
+.bottom-buttons{
+    flex-direction: row;
+    gap: 10px;
+}
+.top-buttons{
+    display: flex;
+    flex-direction:column ;
+    gap: 10px;
+}
